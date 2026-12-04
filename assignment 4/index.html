@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    
+    <h1>WEB DEVELOPMENT QUIZ</h1>
+
+    <!-- ======================================JavaScript================================================ -->
+    <script>
+
+        // Quiz questions stored in an array of objects
+var questions = [
+  { question: "What does HTML stand for?", answer: "Hyper Text Markup Language" },
+  { question: "Which language runs in the browser?", answer: "javascript" },
+  { question: "Which operator is used in 5 + 7?", answer: "Arithmetic" },
+  { question: "Which keyword is used to declare a constant in JavaScript?", answer: "const" },
+  { question: "What does typeof 'hello' return?", answer: "string" }
+];
+
+// Variable to keep track of the score
+var score = 0;
+
+// Function to check the user's answer
+function checkAnswer(userInput, correctAnswer) {
+  if (userInput.toLowerCase().trim() === correctAnswer.toLowerCase().trim()) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+// Function to run the quiz
+function startQuiz() {
+  for (var i = 0; i < questions.length; i++) {
+    var userInput = prompt("Question " + (i + 1) + ": " + questions[i].question);
+
+    // If the user presses Cancel, prompt returns null
+    if (userInput === null) {
+      alert("Quiz cancelled.");
+      break;
+    }
+
+    if (checkAnswer(userInput, questions[i].answer)) {
+      score++;
+      alert("Correct!");
+    } else {
+      alert("Wrong! The correct answer is: " + questions[i].answer);
+    }
+  }
+
+  // Display the final score
+  alert("Quiz finished! Your final score is " + score + " out of " + questions.length);
+  console.log("Final Score: " + score + "/" + questions.length);
+}
+
+// Start the game
+startQuiz(); 
+
+    </script>
+</body>
+</html>
