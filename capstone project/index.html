@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yummishh - order food from your favourite restaurants.">
+  <title>Yummishh | Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER + NAVIGATION ========== -->
+  <header class="glass site-header">
+    <a href="#home" class="logo">Yummishh</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="glass hero-text">
+        <h1>Hungry? We deliver happiness in 30 minutes.</h1>
+        <p>Pizza, burgers, desserts and more from the best restaurants near you.</p>
+        <form class="search-form" action="#menu">
+          <label for="search" class="visually-hidden">Search for food</label>
+          <input type="search" id="search" name="search" placeholder="Search pizza, burger, cake...">
+          <button type="submit" class="btn">Search</button>
+        </form>
+      </div>
+      <img class="hero-img" src="images/ramen.jpg" alt="Bowl of hot ramen with egg and noodles">
+    </section>
+
+    <!-- ========== FEATURED ITEMS ========== -->
+    <section id="featured">
+      <h2>Featured Items</h2>
+      <div class="featured-grid">
+
+        <article class="glass card">
+          <img src="images/veggie-pizza.jpg" alt="Veggie pizza with mushrooms, peppers and basil">
+          <div class="card-body">
+            <h3>Veggie Garden Pizza</h3>
+            <p>Mushrooms, peppers, olives and fresh basil.</p>
+            <p class="price">₹249</p>
+          </div>
+        </article>
+
+        <article class="glass card">
+          <img src="images/cheeseburger.jpg" alt="Cheeseburger with fries">
+          <div class="card-body">
+            <h3>Classic Cheeseburger</h3>
+            <p>Juicy patty, melted cheese, lettuce and tomato.</p>
+            <p class="price">₹199</p>
+          </div>
+        </article>
+
+        <article class="glass card">
+          <img src="images/mille-feuille.jpg" alt="Strawberry mille-feuille">
+          <div class="card-body">
+            <h3>Strawberry Mille-Feuille</h3>
+            <p>Flaky pastry layers with fresh cream.</p>
+            <p class="price">₹149</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== MENU WITH CATEGORY FILTERS (no JavaScript) ========== -->
+    <section id="menu">
+      <h2>Our Menu</h2>
+
+      <div class="menu-wrapper">
+        <!-- hidden radio buttons decide which category is selected -->
+        <input type="radio" name="category" id="all" class="filter-input" checked>
+        <input type="radio" name="category" id="pizza" class="filter-input">
+        <input type="radio" name="category" id="burger" class="filter-input">
+        <input type="radio" name="category" id="dessert" class="filter-input">
+        <input type="radio" name="category" id="drink" class="filter-input">
+
+        <!-- labels act like filter buttons -->
+        <div class="filter-bar">
+          <label for="all">All</label>
+          <label for="pizza">Pizza</label>
+          <label for="burger">Burgers &amp; Fries</label>
+          <label for="dessert">Desserts</label>
+          <label for="drink">Drinks</label>
+        </div>
+
+        <div class="menu-grid">
+
+          <article class="glass card pizza">
+            <img src="images/veggie-pizza.jpg" alt="Veggie pizza with mushrooms, peppers and basil">
+            <div class="card-body">
+              <h3>Veggie Garden Pizza</h3>
+              <p>Mushrooms, peppers, olives and fresh basil.</p>
+              <p class="price">₹249</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card pizza">
+            <img src="images/chicken-tikka-pizza.jpg" alt="Chicken tikka pizza">
+            <div class="card-body">
+              <h3>Chicken Tikka Pizza</h3>
+              <p>Tandoori chicken, onion and capsicum.</p>
+              <p class="price">₹349</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card burger">
+            <img src="images/cheeseburger.jpg" alt="Cheeseburger with fries">
+            <div class="card-body">
+              <h3>Classic Cheeseburger</h3>
+              <p>Juicy patty, melted cheese, lettuce and tomato.</p>
+              <p class="price">₹199</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card burger">
+            <img src="images/fries.jpg" alt="Crispy seasoned fries with two dips">
+            <div class="card-body">
+              <h3>Masala Garlic Fries</h3>
+              <p>Crispy fries with ketchup and a cheesy dip.</p>
+              <p class="price">₹119</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card dessert">
+            <img src="images/mille-feuille.jpg" alt="Strawberry mille-feuille">
+            <div class="card-body">
+              <h3>Strawberry Mille-Feuille</h3>
+              <p>Flaky pastry layers with fresh cream.</p>
+              <p class="price">₹149</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card dessert">
+            <img src="images/donuts.jpg" alt="Box of chocolate donuts">
+            <div class="card-body">
+              <h3>Chocolate Donuts</h3>
+              <p>Box of 4 chocolate-glazed donuts.</p>
+              <p class="price">₹189</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card drink">
+            <img src="images/cola.jpg" alt="Glass of cola with ice">
+            <div class="card-body">
+              <h3>Iced Cola</h3>
+              <p>Chilled cola served over ice.</p>
+              <p class="price">₹79</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="glass card drink">
+            <img src="images/iced-coffee.jpg" alt="Iced coffee with a straw">
+            <div class="card-body">
+              <h3>Iced Coffee</h3>
+              <p>Cold coffee with milk and ice.</p>
+              <p class="price">₹139</p>
+              <a href="#order" class="btn small">Order Now</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESTAURANT CARDS ========== -->
+    <section id="restaurants">
+      <h2>Popular Restaurants</h2>
+      <div class="restaurant-grid">
+
+        <article class="glass card">
+          <img src="images/restaurant-spice-villa.jpg" alt="Inside Spice Villa dining room">
+          <div class="card-body">
+            <h3>Spice Villa</h3>
+            <p>North Indian, Biryani</p>
+            <ul class="info-list">
+              <li>⭐ 4.5</li>
+              <li>🕒 30 min</li>
+              <li>₹300 for two</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="glass card">
+          <img src="images/insta-noodles.jpg" alt="Insta Noodles shop with neon sign">
+          <div class="card-body">
+            <h3>Insta Noodles</h3>
+            <p>Noodles, Asian</p>
+            <ul class="info-list">
+              <li>⭐ 4.2</li>
+              <li>🕒 25 min</li>
+              <li>₹250 for two</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="glass card">
+          <img src="images/green-bowl.jpg" alt="Chicken salad bowl from Green Bowl">
+          <div class="card-body">
+            <h3>Green Bowl</h3>
+            <p>Salads, Healthy Food</p>
+            <ul class="info-list">
+              <li>⭐ 4.7</li>
+              <li>🕒 20 min</li>
+              <li>₹350 for two</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS (ordered list) ========== -->
+    <section id="how">
+      <h2>How It Works</h2>
+      <ol class="glass steps">
+        <li>Choose your favourite dish from the menu.</li>
+        <li>Fill in your delivery details.</li>
+        <li>Pay online or on delivery.</li>
+        <li>Enjoy your hot food at your door!</li>
+      </ol>
+    </section>
+
+    <!-- ========== ORDER FORM ========== -->
+    <section id="order">
+      <h2>Place Your Order</h2>
+      <form class="glass order-form" action="#" method="post">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit number" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="dish">Choose Dish</label>
+            <select id="dish" name="dish">
+              <option>Veggie Garden Pizza</option>
+              <option>Chicken Tikka Pizza</option>
+              <option>Classic Cheeseburger</option>
+              <option>Masala Garlic Fries</option>
+              <option>Strawberry Mille-Feuille</option>
+              <option>Chocolate Donuts</option>
+              <option>Iced Cola</option>
+              <option>Iced Coffee</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Delivery Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="House no, street, city" required></textarea>
+        </div>
+
+        <fieldset>
+          <legend>Payment Method</legend>
+          <label><input type="radio" name="payment" value="cod" checked> Cash on Delivery</label>
+          <label><input type="radio" name="payment" value="upi"> UPI</label>
+          <label><input type="radio" name="payment" value="card"> Card</label>
+        </fieldset>
+
+        <label class="check"><input type="checkbox" name="contactless"> Contactless delivery</label>
+
+        <button type="submit" class="btn">Place Order</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="glass site-footer">
+    <div class="footer-col">
+      <h3>Yummishh</h3>
+      <p>Fast, fresh and tasty food delivery.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <address>
+        support@yummishh.com<br>
+        +91 98765 43210
+      </address>
+    </div>
+    <p class="copyright">&copy; 2026 Yummishh. Made for a web design assignment.</p>
+  </footer>
+
+</body>
+</html>
